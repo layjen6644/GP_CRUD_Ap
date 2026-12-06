@@ -1,1 +1,1 @@
-# GP_CRUD_Ap
+# gp-crud-create-read
